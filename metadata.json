@@ -1,0 +1,6 @@
+{
+  "name": "英語動詞クイズ",
+  "description": "主語と動詞のルール表をもとに、be動詞（現在・過去）・have/has・do/does・仮定法の例外を10問ランダムで学べる英語穴埋めクイズアプリです。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
